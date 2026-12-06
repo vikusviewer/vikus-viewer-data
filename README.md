@@ -1,3 +1,3 @@
 # vikus-viewer-data
 
-Have a look at https://github.com/cpietsch/vikus-viewer
+Have a look at https://github.com/vikusviewer/vikus-viewer
